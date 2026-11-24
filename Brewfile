@@ -7,6 +7,9 @@ cask "dbeaver-community"
 cask "bruno"
 cask "podman-desktop"
 cask "cursor"
+cask "claude"
+cask "claude-code"
+cask "1password-cli"
 
 cask "cloudflare-warp"
 
@@ -15,8 +18,6 @@ cask "ea"
 cask "thunderbird"
 cask "anki"
 cask "activitywatch"
-cask "claude"
-cask "claude-code"
 cask "typora"
 
 brew "starship"
