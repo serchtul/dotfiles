@@ -5,6 +5,7 @@ clojure = "latest"
 node = "lts"
 pnpm = "latest"
 uv = "latest"
+java = "temurin-21"
 
 [settings]
 idiomatic_version_file_enable_tools = ["node"]
