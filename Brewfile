@@ -1,6 +1,9 @@
 tap "tursodatabase/tap", trusted: true
 tap "libsql/sqld", trusted: true
 
+tap "domt4/autoupdate", trusted: { command: "autoupdate" }
+brew "pinentry-mac" # GUI for autoupdate's sudo prompts
+
 cask "ghostty"
 cask "dbeaver-community"
 cask "bruno"
