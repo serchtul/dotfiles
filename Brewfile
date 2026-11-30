@@ -9,6 +9,7 @@ cask "cursor"
 cask "claude"
 cask "claude-code"
 cask "1password-cli"
+cask "grok-bot"
 
 cask "cloudflare-warp"
 
